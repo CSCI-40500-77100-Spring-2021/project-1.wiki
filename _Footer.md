@@ -1,1 +1,1 @@
-Welcome!On this page you will see various user/vendor experience stories that explain the goal of Devour and how they help people. What are your reading for click and find out what we're all about!
+**Welcome! On this page you will see various user/vendor experience stories that explain the goal of Devour and how they help people. What are your reading for click and find out what we're all about!**
