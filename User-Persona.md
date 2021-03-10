@@ -1,2 +1,4 @@
 1. Rumman is a regular student living through the pandemic. He has not seen his friends in over a year because of the pandemic. However they all have been vaccinated and now want to go get some dinner on Friday night and catch up. Only thing is all his friends are still very picky and deciding what to eat is such a hassle for them. How can he solve this problem?
-2. One day Rumman comes across an app called Devour that allows him to put all his friends in one group and once and for all decide what they want to eat. (Will come back to fix only the beginning.) 
+2. One day Rumman comes across an app called Devour that allows him to put all his friends in one group and once and for all decide what they want to eat. (Will come back to fix only the beginning.)
+
+3. Joan is the CEO of her startup and her employees are hungry. It would take too much time and planning to ask everyone what their preferences are every week for lunch. So she finds an app called Devour that lets her create a link to a "lunchroom" that she can send to her employees so they can suggest nearby restaurants and vote tinder-style, on the place they most want.
