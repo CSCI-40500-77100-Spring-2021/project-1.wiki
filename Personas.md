@@ -8,7 +8,7 @@
 
 **Vendor Personas**
 
-1. Tom is a a business owner. He owns a family style restaurant and his capacity is 700 people. Every day people come to eat and have a good time. However Tom wonders if his food is getting enough attention. He hears from a friend about a web app called Devour that not only brings his type of cuisine into peoples attention but also allows them to choose the restaurant as a Tinder/style application. 
+1. Dowon is a business owner. He owns a Korean restaurant in Manhattan. Apps like Yelp and Uber eat offer individual reviews, but there are a lot of likes and dislikes. Dowon wants everyone who comes to his restaurant to come because they want the same kind of food. I believe that then they will have a more satisfying meal and will have a great promotional effect. Dowon hears about a web app called Devour that provides these features and wants to make the most of it. They share a certain food taste, have a happy time, and are also happy with the ability to make friends for a particular food.
 
 2. Gabbi is a business owner who runs a noodle shop. There is no place for her customers to sit because its so small so she makes most of her income through delivery. However she has to pay a different fee to each third party delivery service which is causing he more loss than benefits. Gabbi needs a solution where she can have a single platform that manages all the third party delivery service. She hears about Devour where instead of paying each delivery service a fee she can just pay a fee to Devour that then reaches out to the delivery service to put her business as one of the delivery options. This ends up being successful as Gabbi eventually saves enough money to open another (and bigger location) all thanks to Devour! 
 
