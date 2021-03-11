@@ -6,7 +6,7 @@
 
 3. Joan is the CEO of her startup and her employees are hungry. It would take too much time and planning to ask everyone what their preferences are every week for lunch. So she finds an app called Devour that lets her create a link to a "lunchroom" that she can send to her employees so they can suggest nearby restaurants and vote tinder-style, on the place they most want.
 
-4. **Julia, a user with a food allergy that likes aesthetics**
+4. **Julia, a user with a food allergy that likes aesthetics**<br/>
 Julia, age 24, has just moved to a new city post graduation. She misses NYC because she loved eating at all her favorite gluten free spots. She enjoys eating out doors, listening to live music and having a glass of wine. In her new hometown she wishes she can find places just like the ones back in NYC. So she downloads the Devour app that a friend told her about. Here she can filters restaurants that cater to her dietary restrictions. She’s able to view images of their aesthetics & see how far away they are from nearby museums. She can view the menu and the wine list and even read reviews of her potential new favorite plates. 
 
 **Vendor Personas**
