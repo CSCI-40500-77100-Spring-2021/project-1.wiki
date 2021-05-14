@@ -8,7 +8,7 @@ _A library to help you hash passwords._
 
 We implemented bcrypt by creating a /signup route in our project. 
 * Checks if the following fields are filled out:
-* *  First Name
-- Last Name 
-- Email
-- Password
+    * First Name
+    * Last Name 
+    * Email
+    * Password
