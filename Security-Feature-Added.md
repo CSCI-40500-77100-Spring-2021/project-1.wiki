@@ -15,6 +15,7 @@ We implemented bcrypt by creating a /signup route in our project.
     * Password
 2. It also checks if the user is already in our DB 
 3. If not, we are hashing the password and storing that value. 
+    
     3.1 Define variables 
 const bcrypt = require('bcrypt');
 const saltRounds = 10;
