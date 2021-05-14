@@ -21,10 +21,15 @@ const bcrypt = require('bcrypt'); <br />
 const saltRounds = 10;
 
     3.2  Create a salt <br />
-bcrypt.gensalt();
+using bcrypt.gensalt() Next, we set the saltRounds value. The higher the saltRounds value, the more time the hashing algorithm takes. You want to select a number that is high enough to prevent attacks, but not slower than potential user patience. In this example, we use the default value, 10.
+
 
     3.3 Hash the password <br />
-bcrypt.hash();
+bcrypt.hash(); Is used to hash the passwords, it takes in the salt and password as parameters
 
     3.4 Load hash from your password DB. <br />
-bcrypt.compare();
+bcrypt.compare(); Is a function that compares the stored salted password with the user given unsalted passowrd.
+
+Examples
+![successful_login](https://github.com/CSCI-40500-77100-Spring-2021/project-1/blob/masterMERN/READMEassets/rightpassword.jpg?raw=true)
+![unsuccessful_login](https://github.com/CSCI-40500-77100-Spring-2021/project-1/blob/masterMERN/READMEassets/wrongpassword.jpg?raw=true)
